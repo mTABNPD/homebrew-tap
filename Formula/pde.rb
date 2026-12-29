@@ -1,9 +1,9 @@
 class Pde < Formula
   desc "Internal mTAB developer CLI"
   homepage "https://github.com/mTABNPD/mtab-pde-cli"
-  version "0.1.40"
-  url "https://github.com/mTABNPD/homebrew-tap/releases/download/pde-v0.1.40/pde-darwin-aarch64.tar.gz"
-  sha256 "c5e0ba68f0ac1f0baa961953d32da47a073f4d2bf75c19ec99911c3e502712f9"
+  version "0.1.41"
+  url "https://github.com/mTABNPD/homebrew-tap/releases/download/pde-v0.1.41/pde-darwin-aarch64.tar.gz"
+  sha256 "6ff3c2075f27c7ea0a93f6396df1dd65c38cc5a9597f1e27df39a534a81b4dca"
 
   depends_on :macos
   depends_on arch: :arm64
@@ -13,6 +13,6 @@ class Pde < Formula
   end
 
   test do
-    assert_match "pde 0.1.40", shell_output("#{bin}/pde --version")
+    assert_match "pde 0.1.41", shell_output("#{bin}/pde --version")
   end
 end
